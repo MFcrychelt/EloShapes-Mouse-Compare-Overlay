@@ -91,8 +91,6 @@ const customImageUrl = 'https://ваша-ссылка.png';
 
 ***
 
-***
-
 # 🇬🇧 English
 
 ## Description
