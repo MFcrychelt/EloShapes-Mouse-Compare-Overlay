@@ -11,7 +11,7 @@
 
 ## Описание
 
-**EloShapes Mouse Overlay** — скрипт для Tampermonkey, который накладывает **ваше фото мыши** поверх силуэтов на [eloshapes.com/mouse/compare](eloshapes.com/mouse/compare).
+**EloShapes Mouse Overlay** — скрипт для Tampermonkey, который накладывает **ваше фото мыши** поверх силуэтов на [eloshapes.com/mouse/compare](https://www.eloshapes.com/mouse/compare).
 
 ## Функционал
 
